@@ -1,0 +1,13 @@
+# Raw downloads (re-fetchable via scripts/01_fetch_izmir_static_and_ridership.py & 02)
+data/raw/
+
+# Python / environment artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & temporary files
+.DS_Store
+*.tmp
+*.log

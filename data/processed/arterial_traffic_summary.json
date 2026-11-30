@@ -1,0 +1,73 @@
+{
+  "rows": 19027,
+  "min_date": "2020-06-25",
+  "max_date": "2026-11-27",
+  "distinct_corridors": 8,
+  "overall_median_speed_kmh": 31.5,
+  "am_peak_median_speed_kmh": 32.4,
+  "midday_median_speed_kmh": null,
+  "slowest_corridors": [
+    {
+      "corridor": "Zafer Payzın -> Gaziemir Kavşağı",
+      "obs": 1582,
+      "median_speed_kmh": 25.764705882352942,
+      "median_duration_min": 34.0
+    },
+    {
+      "corridor": "Çiğli Kavşağı -> Zafer Payzın",
+      "obs": 3173,
+      "median_speed_kmh": 28.636363636363637,
+      "median_duration_min": 22.0
+    },
+    {
+      "corridor": "Zafer Payzın -> Çiğli Kavşağı",
+      "obs": 1582,
+      "median_speed_kmh": 29.0,
+      "median_duration_min": 22.0
+    },
+    {
+      "corridor": "Konak Pier -> Marina Kavşağı",
+      "obs": 1582,
+      "median_speed_kmh": 30.0,
+      "median_duration_min": 13.0
+    },
+    {
+      "corridor": "Gaziemir Kavşağı -> Zafer Payzın",
+      "obs": 3174,
+      "median_speed_kmh": 32.0,
+      "median_duration_min": 27.0
+    }
+  ],
+  "fastest_corridors": [
+    {
+      "corridor": "Liman C -> Nilüfer Kavşağı",
+      "obs": 1582,
+      "median_speed_kmh": 37.0,
+      "median_duration_min": 14.0
+    },
+    {
+      "corridor": "Nilüfer Kavşağı -> Liman C",
+      "obs": 3174,
+      "median_speed_kmh": 34.4,
+      "median_duration_min": 15.0
+    },
+    {
+      "corridor": "Marina Kavşağı -> Konak Pier",
+      "obs": 3174,
+      "median_speed_kmh": 32.5,
+      "median_duration_min": 12.0
+    },
+    {
+      "corridor": "Gaziemir Kavşağı -> Zafer Payzın",
+      "obs": 3174,
+      "median_speed_kmh": 32.0,
+      "median_duration_min": 27.0
+    },
+    {
+      "corridor": "Konak Pier -> Marina Kavşağı",
+      "obs": 1582,
+      "median_speed_kmh": 30.0,
+      "median_duration_min": 13.0
+    }
+  ]
+}

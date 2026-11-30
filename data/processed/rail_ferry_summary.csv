@@ -1,0 +1,5 @@
+mode,system,routes_or_od_pairs,stops_or_piers,weekday_trips,saturday_trips,sunday_trips,median_am_peak_headway_min
+metro,İzmir Metro,2,24,328,296,220,5.0
+tram,Tram İzmir,5,53,705,689,627,17.0
+izban,İZBAN,8,41,239,220,220,24.0
+ferry,İZDENİZ,36,11,498,364,361,
