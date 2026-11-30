@@ -86,6 +86,10 @@ def main() -> int:
     parser.add_argument("--max-workers", type=int, default=1, help="Concurrent workers (default: 1 to avoid 429).")
     parser.add_argument("--delay", type=float, default=0.7, help="Per-request delay in seconds (default: 0.7).")
     parser.add_argument("--top-n", type=int, default=0, help="Poll only top-N lines from eshot_line_supply.csv (0 = all).")
+    parser.add_argument("--parquet-out", type=Path, default=None, help="Optional extra Parquet output path for fleet snapshot.")
+    parser.add_argument("--hub-out", type=Path, default=None, help="Optional extra JSON output path for hub arrivals.")
+    parser.add_argument("--skip-hubs", action="store_true", help="Skip querying hub approaching-bus ETAs.")
+    parser.add_argument("--hub-count", type=int, default=10, help="Number of hub stops to query for ETAs (default: 10).")
     args = parser.parse_args()
 
     RAW_RT.mkdir(parents=True, exist_ok=True)
@@ -93,20 +97,23 @@ def main() -> int:
 
     hatlar_path = RAW_ESHOT / "hatlar.json"
     duraklar_path = RAW_ESHOT / "duraklar.json"
-    if not hatlar_path.exists() or not duraklar_path.exists():
-        print("[ERROR] Missing hatlar.json or duraklar.json; run 01_fetch_izmir_static_and_ridership.py first.", file=sys.stderr)
-        return 1
-
     supply_path = PROC_DIR / "eshot_line_supply.csv"
+
     if args.top_n > 0 and supply_path.exists():
         sup = pd.read_csv(supply_path)
         hat_nos = sup["HatNo"].astype(str).str.strip().head(args.top_n).tolist()
-    else:
+    elif hatlar_path.exists():
         with hatlar_path.open("r", encoding="utf-8-sig") as f:
             hatlar = json.load(f)["Data"]
         hat_nos = sorted({str(h["HatNo"]).strip() for h in hatlar if h.get("HatNo") is not None})
         if args.top_n > 0:
             hat_nos = hat_nos[: args.top_n]
+    elif supply_path.exists():
+        sup = pd.read_csv(supply_path)
+        hat_nos = sup["HatNo"].astype(str).str.strip().tolist()
+    else:
+        print("[ERROR] Missing hatlar.json and eshot_line_supply.csv; run 01_fetch_izmir_static_and_ridership.py first.", file=sys.stderr)
+        return 1
     print(f"[LIVE FLEET] Querying {len(hat_nos)} ESHOT lines via openapi.izmir.bel.tr (workers={args.max_workers}, delay={args.delay}s)...")
 
     captured_utc = datetime.now(timezone.utc).isoformat()
@@ -168,6 +175,10 @@ def main() -> int:
     csv_out = PROC_DIR / "live_fleet_snapshot.csv"
     geojson_out = PROC_DIR / "live_fleet_snapshot.geojson"
     df.to_csv(csv_out, index=False)
+    if args.parquet_out is not None:
+        args.parquet_out.parent.mkdir(parents=True, exist_ok=True)
+        df.to_parquet(args.parquet_out, index=False)
+        print(f"[OK] Saved Parquet snapshot to {args.parquet_out}")
     gdf = gpd.GeoDataFrame(
         df,
         geometry=[Point(xy) for xy in zip(df["lon"], df["lat"])],
@@ -179,13 +190,20 @@ def main() -> int:
         f"(raw records={total_records:,}, errors={len(errors)})"
     )
 
-    # Query live approaching buses for 10 major hub stops
+    if args.skip_hubs:
+        return 0
+
+    if not duraklar_path.exists():
+        print("[WARN] duraklar.json not found; skipping hub ETA queries.")
+        return 0
+
+    # Query live approaching buses for major hub stops
     with duraklar_path.open("r", encoding="utf-8-sig") as f:
         duraklar = json.load(f)["Data"]
 
     selected_stops: list[dict[str, Any]] = []
     used_codes: set[int] = set()
-    for kw in HUB_KEYWORDS:
+    for kw in HUB_KEYWORDS[: max(0, args.hub_count)]:
         kw_low = kw.lower()
         match = next(
             (
@@ -225,7 +243,8 @@ def main() -> int:
             print(f"  Hub stop {st['durak_kodu']} ({st['durak_adi']}): error {exc}")
         time.sleep(0.1)
 
-    arr_out = RAW_RT / "sample_hub_arrivals.json"
+    arr_out = args.hub_out if args.hub_out is not None else (RAW_RT / "sample_hub_arrivals.json")
+    arr_out.parent.mkdir(parents=True, exist_ok=True)
     with arr_out.open("w", encoding="utf-8") as f:
         json.dump(
             {"captured_local": captured_local, "stops": hub_arrivals},

@@ -1,0 +1,47 @@
+name: Build İzmir Multimodal OD Matrices
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Weekly Monday 03:00 UTC (06:00 TRT)
+    - cron: "0 3 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  build-od:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Install Python 3.12 dependencies
+        run: uv sync --python 3.12
+
+      - name: Fetch static İzmir PuT, GTFS, ridership, and demographic datasets
+        run: uv run python scripts/01_fetch_izmir_static_and_ridership.py
+
+      - name: Analyze multimodal supply, hubs, and ridership
+        run: uv run python scripts/03_analyze_izmir_put.py
+
+      - name: Build 5-mode transit skims and calibrated OD matrices
+        run: uv run python scripts/05_build_izmir_od_matrix.py
+
+      - name: Generate OD analytical report
+        run: uv run python scripts/06_generate_od_report.py
+
+      - name: Publish summary to workflow job page
+        run: cat reports/izmir_od_report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload OD matrices and report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: izmir-od-matrices
+          path: |
+            data/processed/od_*
+            reports/izmir_od_report.md
+          retention-days: 90

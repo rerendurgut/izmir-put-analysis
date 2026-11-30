@@ -1,0 +1,76 @@
+name: Collect Live İzmir Fleet Snapshots
+
+on:
+  schedule:
+    # Hourly from 04:00 to 19:00 UTC (07:00 to 22:00 TRT)
+    - cron: "0 4-19 * * *"
+  workflow_dispatch:
+    inputs:
+      top_n:
+        description: "Number of top ESHOT lines (by weekday trips) to poll"
+        required: false
+        default: "60"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: realtime-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Install Python 3.12 dependencies
+        run: uv sync --python 3.12
+
+      - name: Fetch ESHOT stop catalog for hub ETA lookups
+        run: |
+          mkdir -p data/raw/eshot
+          curl -fsSL --retry 3 -m 60 "https://acikveriwapi.izmir.bel.tr/AcikVeriEshot/Duraklar/DuraklariGetir" -o data/raw/eshot/duraklar.json
+
+      - name: Capture rate-limit-safe live bus GPS and hub ETAs
+        run: |
+          DATE_DIR=$(date -u +%Y-%m-%d)
+          STAMP=$(date -u +%Y%m%d_%H%M_utc)
+          mkdir -p "/tmp/rt_out/${DATE_DIR}"
+          TOP_N="${{ inputs.top_n || '60' }}"
+          uv run python scripts/02_capture_izmir_realtime_snapshot.py \
+            --top-n "${TOP_N}" \
+            --max-workers 1 \
+            --delay 0.7 \
+            --hub-count 10 \
+            --parquet-out "/tmp/rt_out/${DATE_DIR}/fleet_${STAMP}.parquet" \
+            --hub-out "/tmp/rt_out/${DATE_DIR}/hub_arrivals_${STAMP}.json"
+          echo "DATE_DIR=${DATE_DIR}" >> "$GITHUB_ENV"
+          echo "STAMP=${STAMP}" >> "$GITHUB_ENV"
+
+      - name: Push snapshot to orphan realtime-data branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin realtime-data >/dev/null 2>&1; then
+            git fetch origin realtime-data
+            git checkout -B realtime-data origin/realtime-data
+          else
+            git checkout --orphan realtime-data
+            git rm -rf . >/dev/null 2>&1 || true
+            rm -rf data scripts reports pyproject.toml uv.lock .gitignore README.md || true
+          fi
+
+          mkdir -p "snapshots/${DATE_DIR}"
+          cp "/tmp/rt_out/${DATE_DIR}/fleet_${STAMP}.parquet" "snapshots/${DATE_DIR}/"
+          cp "/tmp/rt_out/${DATE_DIR}/hub_arrivals_${STAMP}.json" "snapshots/${DATE_DIR}/"
+          git add "snapshots/${DATE_DIR}/"
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(realtime): capture İzmir snapshot ${STAMP}"
+            git push origin realtime-data
+          fi

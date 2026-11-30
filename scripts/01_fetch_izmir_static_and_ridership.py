@@ -10,6 +10,7 @@ import zipfile
 from pathlib import Path
 from typing import Any
 
+import geopandas as gpd
 import pandas as pd
 import requests
 
@@ -54,6 +55,16 @@ OTHER_FILES: list[tuple[str, str, str]] = [
         "demographics",
         "mahalle_nufus_2023.csv",
         "https://acikveri.bizizmir.com/dataset/133f2cf5-4202-4da7-97cc-7fbfd6365abe/resource/5b0761ce-e97d-4f0d-bcbe-99ff6b8afc91/download/cinsiyete-gore-mahalle-nufuslari.csv",
+    ),
+    (
+        "demographics",
+        "ilceler.geojson",
+        "https://acikveri.bizizmir.com/dataset/9292e9ab-3832-45a7-99e6-b1c5c6e35264/resource/c4b1da96-c547-4cca-a9a7-4053d0fee54f/download/ilceler.geojson",
+    ),
+    (
+        "demographics",
+        "bina_sayilari_mahalle.csv",
+        "https://acikveri.bizizmir.com/dataset/0b01d2a8-47de-40bf-8a48-17d33adbe2a6/resource/54af6862-2d36-48d0-838f-a42133e8b943/download/bina-sayilari-mahalle-bazli.csv",
     ),
 ]
 
@@ -252,6 +263,10 @@ def main() -> int:
         elif fname.endswith(".xlsx"):
             xl = pd.ExcelFile(dest)
             print(f"    XLSX sheets={xl.sheet_names}")
+        elif fname.endswith(".geojson"):
+            gdf = gpd.read_file(dest)
+            cols = [c for c in gdf.columns if c != "geometry"]
+            print(f"    GeoJSON features={len(gdf):,}, crs={gdf.crs}, cols={cols}")
 
     if failures:
         print(f"\nCompleted with {len(failures)} failure(s): {failures}", file=sys.stderr)

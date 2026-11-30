@@ -1,0 +1,34 @@
+{
+  "weekday_days_2023": 260,
+  "observed_weekday_boardings": 1768277.0,
+  "observed_weekday_transfers": 528966.2,
+  "observed_transfer_ratio": 0.2991,
+  "target_linked_weekday_trips": 1239310.8,
+  "observed_mode_shares": {
+    "bus": 0.6247,
+    "metro": 0.157,
+    "izban": 0.1411,
+    "tram": 0.0538,
+    "ferry": 0.0234
+  },
+  "beta": 0.025,
+  "furness_max_err": 0.002856164268905559,
+  "loss": 0.4053,
+  "mean_gen_time_min": 66.93,
+  "mean_distance_km": 15.82,
+  "modeled_transfer_ratio": 0.3237,
+  "modeled_mode_shares": {
+    "bus": 0.6817,
+    "metro": 0.117,
+    "izban": 0.1932,
+    "tram": 0.0003,
+    "ferry": 0.0077
+  },
+  "traced_coverage_pct": 85.0,
+  "active_tazs": 891,
+  "districts": 30,
+  "reachable_pairs_pct": 100.0,
+  "neighborhood_pairs_ge_1_trip": 189204,
+  "district_desire_lines_ge_500": 302,
+  "elapsed_sec": 7.1
+}

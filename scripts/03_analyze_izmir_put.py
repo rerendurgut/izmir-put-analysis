@@ -242,15 +242,19 @@ def analyze_eshot_and_stops() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame,
         .rename(columns={"HAT_NO": "HatNo"})
     )
 
-    # Live fleet counts
-    live_df = pd.read_csv(PROC_DIR / "live_fleet_snapshot.csv")
-    live_df["hat_no"] = live_df["hat_no"].astype(str).str.strip()
-    live_counts = (
-        live_df.groupby("hat_no")["otobus_id"]
-        .nunique()
-        .reset_index(name="live_active_buses")
-        .rename(columns={"hat_no": "HatNo"})
-    )
+    # Live fleet counts (optional if running before live capture)
+    live_path = PROC_DIR / "live_fleet_snapshot.csv"
+    if live_path.exists():
+        live_df = pd.read_csv(live_path)
+        live_df["hat_no"] = live_df["hat_no"].astype(str).str.strip()
+        live_counts = (
+            live_df.groupby("hat_no")["otobus_id"]
+            .nunique()
+            .reset_index(name="live_active_buses")
+            .rename(columns={"hat_no": "HatNo"})
+        )
+    else:
+        live_counts = pd.DataFrame(columns=["HatNo", "live_active_buses"])
 
     supply_df = (
         hatlar_df[
