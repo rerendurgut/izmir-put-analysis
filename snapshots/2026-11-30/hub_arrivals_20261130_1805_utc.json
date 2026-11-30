@@ -1,0 +1,831 @@
+{
+  "captured_local": "2026-11-30T18:05:51.210884+00:00",
+  "stops": [
+    {
+      "keyword": "Konak",
+      "durak_kodu": 12119,
+      "durak_adi": "Konak Ömer Lütfü Akad Ortaokulu",
+      "ilce": "KONAK",
+      "approaching_count": 3,
+      "approaching": [
+        {
+          "KalanDurakSayisi": 2,
+          "HattinYonu": 2,
+          "KoorY": "27,12962",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,40599333",
+          "EngelliMi": false,
+          "HatNumarasi": 30,
+          "HatAdi": "KONAK - KAYNAK",
+          "OtobusId": 12108
+        },
+        {
+          "KalanDurakSayisi": 4,
+          "HattinYonu": 2,
+          "KoorY": "27,127785",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,41513833",
+          "EngelliMi": true,
+          "HatNumarasi": 29,
+          "HatAdi": "KONAK - KADRİYE MAHALLESİ",
+          "OtobusId": 10033
+        },
+        {
+          "KalanDurakSayisi": 4,
+          "HattinYonu": 2,
+          "KoorY": "27,12783333",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,41505667",
+          "EngelliMi": false,
+          "HatNumarasi": 30,
+          "HatAdi": "KONAK - KAYNAK",
+          "OtobusId": 12116
+        }
+      ]
+    },
+    {
+      "keyword": "Halkapınar",
+      "durak_kodu": 10492,
+      "durak_adi": "Halkapınar 2",
+      "ilce": "KONAK",
+      "approaching_count": 2,
+      "approaching": [
+        {
+          "KalanDurakSayisi": 21,
+          "HattinYonu": 1,
+          "KoorY": "27,13142667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,46939167",
+          "EngelliMi": true,
+          "HatNumarasi": 77,
+          "HatAdi": "NAFİZ GÜRMAN - HALKAPINAR METR",
+          "OtobusId": 11163
+        },
+        {
+          "KalanDurakSayisi": 29,
+          "HattinYonu": 1,
+          "KoorY": "27,14286667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,48817",
+          "EngelliMi": true,
+          "HatNumarasi": 477,
+          "HatAdi": "NAFİZ GÜRMAN - HALKAPINAR METR",
+          "OtobusId": 11790
+        }
+      ]
+    },
+    {
+      "keyword": "Fahrettin Altay",
+      "durak_kodu": 50007,
+      "durak_adi": "Fahrettin Altay Meydan 2",
+      "ilce": "BALÇOVA",
+      "approaching_count": 8,
+      "approaching": [
+        {
+          "KalanDurakSayisi": 2,
+          "HattinYonu": 2,
+          "KoorY": "27,07621",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,39863333",
+          "EngelliMi": false,
+          "HatNumarasi": 480,
+          "HatAdi": "ÜÇKUYULAR İSKELE - İNCİRALTI",
+          "OtobusId": 2170
+        },
+        {
+          "KalanDurakSayisi": 2,
+          "HattinYonu": 1,
+          "KoorY": "27,07740667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,39907833",
+          "EngelliMi": true,
+          "HatNumarasi": 510,
+          "HatAdi": "GAZİEMİR - BALÇOVA",
+          "OtobusId": 11038
+        },
+        {
+          "KalanDurakSayisi": 3,
+          "HattinYonu": 2,
+          "KoorY": "27,069235",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,40500333",
+          "EngelliMi": false,
+          "HatNumarasi": 25,
+          "HatAdi": "F.ALTAY AKT. - OYUNLAR KÖYÜ",
+          "OtobusId": 3019
+        },
+        {
+          "KalanDurakSayisi": 3,
+          "HattinYonu": 2,
+          "KoorY": "27,06894667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,40504833",
+          "EngelliMi": false,
+          "HatNumarasi": 480,
+          "HatAdi": "ÜÇKUYULAR İSKELE - İNCİRALTI",
+          "OtobusId": 31119
+        },
+        {
+          "KalanDurakSayisi": 3,
+          "HattinYonu": 2,
+          "KoorY": "27,068925",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,40502833",
+          "EngelliMi": false,
+          "HatNumarasi": 480,
+          "HatAdi": "ÜÇKUYULAR İSKELE - İNCİRALTI",
+          "OtobusId": 30009
+        },
+        {
+          "KalanDurakSayisi": 3,
+          "HattinYonu": 2,
+          "KoorY": "27,06894667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,40504833",
+          "EngelliMi": false,
+          "HatNumarasi": 480,
+          "HatAdi": "ÜÇKUYULAR İSKELE - İNCİRALTI",
+          "OtobusId": 31120
+        },
+        {
+          "KalanDurakSayisi": 4,
+          "HattinYonu": 1,
+          "KoorY": "27,08419667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,35906833",
+          "EngelliMi": false,
+          "HatNumarasi": 510,
+          "HatAdi": "GAZİEMİR - BALÇOVA",
+          "OtobusId": 3033
+        },
+        {
+          "KalanDurakSayisi": 13,
+          "HattinYonu": 1,
+          "KoorY": "27,13168833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,31605333",
+          "EngelliMi": false,
+          "HatNumarasi": 510,
+          "HatAdi": "GAZİEMİR - BALÇOVA",
+          "OtobusId": 11969
+        }
+      ]
+    },
+    {
+      "keyword": "Bornova Metro",
+      "durak_kodu": 30012,
+      "durak_adi": "Bornova Metro",
+      "ilce": "BORNOVA",
+      "approaching_count": 0,
+      "approaching": []
+    },
+    {
+      "keyword": "Şirinyer",
+      "durak_kodu": 40141,
+      "durak_adi": " Şirinyer Ertuğrul Gazi Anadolu Lisesi",
+      "ilce": "BUCA",
+      "approaching_count": 9,
+      "approaching": [
+        {
+          "KalanDurakSayisi": 2,
+          "HattinYonu": 1,
+          "KoorY": "27,14257167",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,393465",
+          "EngelliMi": false,
+          "HatNumarasi": 671,
+          "HatAdi": "ŞİRİNYER AKT. MER - F.ALTAY",
+          "OtobusId": 2120
+        },
+        {
+          "KalanDurakSayisi": 3,
+          "HattinYonu": 2,
+          "KoorY": "27,12818167",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,41502333",
+          "EngelliMi": true,
+          "HatNumarasi": 417,
+          "HatAdi": "KONAK - BUCA KOOP",
+          "OtobusId": 3040
+        },
+        {
+          "KalanDurakSayisi": 3,
+          "HattinYonu": 2,
+          "KoorY": "27,12623333",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,416025",
+          "EngelliMi": true,
+          "HatNumarasi": 417,
+          "HatAdi": "KONAK - BUCA KOOP",
+          "OtobusId": 12530
+        },
+        {
+          "KalanDurakSayisi": 5,
+          "HattinYonu": 2,
+          "KoorY": "27,12832167",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,40765167",
+          "EngelliMi": true,
+          "HatNumarasi": 171,
+          "HatAdi": "KONAK - TINAZTEPE",
+          "OtobusId": 11617
+        },
+        {
+          "KalanDurakSayisi": 6,
+          "HattinYonu": 2,
+          "KoorY": "27,12870167",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,41057667",
+          "EngelliMi": true,
+          "HatNumarasi": 105,
+          "HatAdi": "KONAK - ÇAMLIKULE",
+          "OtobusId": 11316
+        },
+        {
+          "KalanDurakSayisi": 6,
+          "HattinYonu": 2,
+          "KoorY": "27,12875667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,40896",
+          "EngelliMi": false,
+          "HatNumarasi": 484,
+          "HatAdi": "KONAK - YEŞİLBAĞLAR",
+          "OtobusId": 3037
+        },
+        {
+          "KalanDurakSayisi": 7,
+          "HattinYonu": 2,
+          "KoorY": "27,12291167",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,41423167",
+          "EngelliMi": false,
+          "HatNumarasi": 233,
+          "HatAdi": "KONAK - ESBAŞ AKTARMA",
+          "OtobusId": 3142
+        },
+        {
+          "KalanDurakSayisi": 9,
+          "HattinYonu": 2,
+          "KoorY": "27,12716667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,41655",
+          "EngelliMi": false,
+          "HatNumarasi": 171,
+          "HatAdi": "KONAK - TINAZTEPE",
+          "OtobusId": 2018
+        },
+        {
+          "KalanDurakSayisi": 9,
+          "HattinYonu": 2,
+          "KoorY": "27,12731333",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,41642167",
+          "EngelliMi": false,
+          "HatNumarasi": 171,
+          "HatAdi": "KONAK - TINAZTEPE",
+          "OtobusId": 3045
+        }
+      ]
+    },
+    {
+      "keyword": "Evka 3",
+      "durak_kodu": 31770,
+      "durak_adi": "Evka 3 Aktarma Merkezi",
+      "ilce": "BORNOVA",
+      "approaching_count": 1,
+      "approaching": [
+        {
+          "KalanDurakSayisi": 17,
+          "HattinYonu": 1,
+          "KoorY": "27,15987167",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,48433167",
+          "EngelliMi": false,
+          "HatNumarasi": 559,
+          "HatAdi": "BAYRAKLI TOP. KON.-EVKA3 METRO",
+          "OtobusId": 10273
+        }
+      ]
+    },
+    {
+      "keyword": "Üçkuyular",
+      "durak_kodu": 50130,
+      "durak_adi": "Üçkuyular iskele Son Durak",
+      "ilce": "BALÇOVA",
+      "approaching_count": 1,
+      "approaching": [
+        {
+          "KalanDurakSayisi": 13,
+          "HattinYonu": 2,
+          "KoorY": "27,10953167",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,408345",
+          "EngelliMi": false,
+          "HatNumarasi": 10,
+          "HatAdi": "KONAK - ÜÇKUYULAR İSKELE",
+          "OtobusId": 2235
+        }
+      ]
+    },
+    {
+      "keyword": "Otogar",
+      "durak_kodu": 31556,
+      "durak_adi": "Otogar Benzinlik",
+      "ilce": "BORNOVA",
+      "approaching_count": 37,
+      "approaching": [
+        {
+          "KalanDurakSayisi": 1,
+          "HattinYonu": 2,
+          "KoorY": "27,212965",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,4316",
+          "EngelliMi": true,
+          "HatNumarasi": 505,
+          "HatAdi": "BORNOVA METRO - ÇAMKULE",
+          "OtobusId": 10124
+        },
+        {
+          "KalanDurakSayisi": 3,
+          "HattinYonu": 1,
+          "KoorY": "27,21258",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,429075",
+          "EngelliMi": false,
+          "HatNumarasi": 302,
+          "HatAdi": "OTOGAR - KONAK",
+          "OtobusId": 2169
+        },
+        {
+          "KalanDurakSayisi": 3,
+          "HattinYonu": 1,
+          "KoorY": "27,20515167",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,42552333",
+          "EngelliMi": false,
+          "HatNumarasi": 505,
+          "HatAdi": "ÇAMKULE - BORNOVA METRO",
+          "OtobusId": 10279
+        },
+        {
+          "KalanDurakSayisi": 3,
+          "HattinYonu": 1,
+          "KoorY": "27,21253",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,42910333",
+          "EngelliMi": false,
+          "HatNumarasi": 302,
+          "HatAdi": "OTOGAR - KONAK",
+          "OtobusId": 2087
+        },
+        {
+          "KalanDurakSayisi": 9,
+          "HattinYonu": 1,
+          "KoorY": "27,16274",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,46386333",
+          "EngelliMi": false,
+          "HatNumarasi": 602,
+          "HatAdi": "MENEMEN AKTARMA - İZMİR OTOGAR",
+          "OtobusId": 22015
+        },
+        {
+          "KalanDurakSayisi": 9,
+          "HattinYonu": 1,
+          "KoorY": "27,16279667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,4638",
+          "EngelliMi": false,
+          "HatNumarasi": 602,
+          "HatAdi": "MENEMEN AKTARMA - İZMİR OTOGAR",
+          "OtobusId": 22530
+        },
+        {
+          "KalanDurakSayisi": 9,
+          "HattinYonu": 1,
+          "KoorY": "27,163595",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,46272667",
+          "EngelliMi": false,
+          "HatNumarasi": 602,
+          "HatAdi": "MENEMEN AKTARMA - İZMİR OTOGAR",
+          "OtobusId": 22529
+        },
+        {
+          "KalanDurakSayisi": 11,
+          "HattinYonu": 1,
+          "KoorY": "27,13023",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,46596667",
+          "EngelliMi": false,
+          "HatNumarasi": 608,
+          "HatAdi": "EGEKENT 2 - İZMİR OTOGAR",
+          "OtobusId": 22033
+        },
+        {
+          "KalanDurakSayisi": 11,
+          "HattinYonu": 1,
+          "KoorY": "27,13040667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,465905",
+          "EngelliMi": false,
+          "HatNumarasi": 608,
+          "HatAdi": "EGEKENT 2 - İZMİR OTOGAR",
+          "OtobusId": 22566
+        },
+        {
+          "KalanDurakSayisi": 11,
+          "HattinYonu": 1,
+          "KoorY": "27,13040667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,465905",
+          "EngelliMi": false,
+          "HatNumarasi": 608,
+          "HatAdi": "EGEKENT 2 - İZMİR OTOGAR",
+          "OtobusId": 22565
+        },
+        {
+          "KalanDurakSayisi": 12,
+          "HattinYonu": 1,
+          "KoorY": "27,171695",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,4338",
+          "EngelliMi": true,
+          "HatNumarasi": 505,
+          "HatAdi": "ÇAMKULE - BORNOVA METRO",
+          "OtobusId": 12233
+        },
+        {
+          "KalanDurakSayisi": 12,
+          "HattinYonu": 1,
+          "KoorY": "27,18867833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,41455333",
+          "EngelliMi": false,
+          "HatNumarasi": 505,
+          "HatAdi": "ÇAMKULE - BORNOVA METRO",
+          "OtobusId": 10217
+        },
+        {
+          "KalanDurakSayisi": 15,
+          "HattinYonu": 2,
+          "KoorY": "27,21402833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,45863667",
+          "EngelliMi": false,
+          "HatNumarasi": 505,
+          "HatAdi": "BORNOVA METRO - ÇAMKULE",
+          "OtobusId": 10218
+        },
+        {
+          "KalanDurakSayisi": 19,
+          "HattinYonu": 1,
+          "KoorY": "27,08909833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,48177",
+          "EngelliMi": false,
+          "HatNumarasi": 602,
+          "HatAdi": "MENEMEN AKTARMA - İZMİR OTOGAR",
+          "OtobusId": 22615
+        },
+        {
+          "KalanDurakSayisi": 19,
+          "HattinYonu": 1,
+          "KoorY": "27,088535",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,482135",
+          "EngelliMi": false,
+          "HatNumarasi": 602,
+          "HatAdi": "MENEMEN AKTARMA - İZMİR OTOGAR",
+          "OtobusId": 22129
+        },
+        {
+          "KalanDurakSayisi": 19,
+          "HattinYonu": 1,
+          "KoorY": "27,088535",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,482135",
+          "EngelliMi": false,
+          "HatNumarasi": 602,
+          "HatAdi": "MENEMEN AKTARMA - İZMİR OTOGAR",
+          "OtobusId": 22614
+        },
+        {
+          "KalanDurakSayisi": 49,
+          "HattinYonu": 1,
+          "KoorY": "27,07409833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,61110833",
+          "EngelliMi": false,
+          "HatNumarasi": 660,
+          "HatAdi": "YENİ FOÇA - İZMİR OTOGAR",
+          "OtobusId": 23513
+        },
+        {
+          "KalanDurakSayisi": 49,
+          "HattinYonu": 1,
+          "KoorY": "27,07403",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,61120167",
+          "EngelliMi": false,
+          "HatNumarasi": 660,
+          "HatAdi": "YENİ FOÇA - İZMİR OTOGAR",
+          "OtobusId": 23007
+        },
+        {
+          "KalanDurakSayisi": 49,
+          "HattinYonu": 1,
+          "KoorY": "27,07539333",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,60890667",
+          "EngelliMi": false,
+          "HatNumarasi": 660,
+          "HatAdi": "YENİ FOÇA - İZMİR OTOGAR",
+          "OtobusId": 23514
+        },
+        {
+          "KalanDurakSayisi": 51,
+          "HattinYonu": 1,
+          "KoorY": "27,0498",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,55427333",
+          "EngelliMi": false,
+          "HatNumarasi": 608,
+          "HatAdi": "EGEKENT 2 - İZMİR OTOGAR",
+          "OtobusId": 22004
+        },
+        {
+          "KalanDurakSayisi": 51,
+          "HattinYonu": 1,
+          "KoorY": "27,0498",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,55427333",
+          "EngelliMi": false,
+          "HatNumarasi": 608,
+          "HatAdi": "EGEKENT 2 - İZMİR OTOGAR",
+          "OtobusId": 22508
+        },
+        {
+          "KalanDurakSayisi": 51,
+          "HattinYonu": 1,
+          "KoorY": "27,04984833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,55782667",
+          "EngelliMi": false,
+          "HatNumarasi": 608,
+          "HatAdi": "EGEKENT 2 - İZMİR OTOGAR",
+          "OtobusId": 22001
+        },
+        {
+          "KalanDurakSayisi": 51,
+          "HattinYonu": 1,
+          "KoorY": "27,04984833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,55782667",
+          "EngelliMi": false,
+          "HatNumarasi": 608,
+          "HatAdi": "EGEKENT 2 - İZMİR OTOGAR",
+          "OtobusId": 22501
+        },
+        {
+          "KalanDurakSayisi": 51,
+          "HattinYonu": 1,
+          "KoorY": "27,04984833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,55782667",
+          "EngelliMi": false,
+          "HatNumarasi": 608,
+          "HatAdi": "EGEKENT 2 - İZMİR OTOGAR",
+          "OtobusId": 22502
+        },
+        {
+          "KalanDurakSayisi": 51,
+          "HattinYonu": 1,
+          "KoorY": "27,04939",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,55762333",
+          "EngelliMi": false,
+          "HatNumarasi": 608,
+          "HatAdi": "EGEKENT 2 - İZMİR OTOGAR",
+          "OtobusId": 22507
+        },
+        {
+          "KalanDurakSayisi": 54,
+          "HattinYonu": 1,
+          "KoorY": "27,07569",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,60359",
+          "EngelliMi": false,
+          "HatNumarasi": 602,
+          "HatAdi": "MENEMEN AKTARMA - İZMİR OTOGAR",
+          "OtobusId": 22023
+        },
+        {
+          "KalanDurakSayisi": 54,
+          "HattinYonu": 1,
+          "KoorY": "27,07571667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,60359833",
+          "EngelliMi": false,
+          "HatNumarasi": 602,
+          "HatAdi": "MENEMEN AKTARMA - İZMİR OTOGAR",
+          "OtobusId": 22545
+        },
+        {
+          "KalanDurakSayisi": 54,
+          "HattinYonu": 1,
+          "KoorY": "27,07569",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,60359",
+          "EngelliMi": false,
+          "HatNumarasi": 602,
+          "HatAdi": "MENEMEN AKTARMA - İZMİR OTOGAR",
+          "OtobusId": 22546
+        },
+        {
+          "KalanDurakSayisi": 77,
+          "HattinYonu": 1,
+          "KoorY": "26,89724833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,73201",
+          "EngelliMi": false,
+          "HatNumarasi": 660,
+          "HatAdi": "YENİ FOÇA - İZMİR OTOGAR",
+          "OtobusId": 23504
+        },
+        {
+          "KalanDurakSayisi": 77,
+          "HattinYonu": 1,
+          "KoorY": "26,89715",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,73197167",
+          "EngelliMi": false,
+          "HatNumarasi": 660,
+          "HatAdi": "YENİ FOÇA - İZMİR OTOGAR",
+          "OtobusId": 23002
+        },
+        {
+          "KalanDurakSayisi": 77,
+          "HattinYonu": 1,
+          "KoorY": "26,89724833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,73201",
+          "EngelliMi": false,
+          "HatNumarasi": 660,
+          "HatAdi": "YENİ FOÇA - İZMİR OTOGAR",
+          "OtobusId": 23503
+        },
+        {
+          "KalanDurakSayisi": 97,
+          "HattinYonu": 1,
+          "KoorY": "26,83428833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,73815167",
+          "EngelliMi": false,
+          "HatNumarasi": 660,
+          "HatAdi": "YENİ FOÇA - İZMİR OTOGAR",
+          "OtobusId": 23509
+        },
+        {
+          "KalanDurakSayisi": 97,
+          "HattinYonu": 1,
+          "KoorY": "26,83431167",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,73813167",
+          "EngelliMi": false,
+          "HatNumarasi": 660,
+          "HatAdi": "YENİ FOÇA - İZMİR OTOGAR",
+          "OtobusId": 23005
+        },
+        {
+          "KalanDurakSayisi": 97,
+          "HattinYonu": 1,
+          "KoorY": "26,83428833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,73815",
+          "EngelliMi": false,
+          "HatNumarasi": 660,
+          "HatAdi": "YENİ FOÇA - İZMİR OTOGAR",
+          "OtobusId": 23510
+        },
+        {
+          "KalanDurakSayisi": 188,
+          "HattinYonu": 1,
+          "KoorY": "28,215995",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,23184167",
+          "EngelliMi": false,
+          "HatNumarasi": 806,
+          "HatAdi": "KİRAZ - OTOGAR",
+          "OtobusId": 21017
+        },
+        {
+          "KalanDurakSayisi": 188,
+          "HattinYonu": 1,
+          "KoorY": "28,21495333",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,23159667",
+          "EngelliMi": false,
+          "HatNumarasi": 806,
+          "HatAdi": "KİRAZ - OTOGAR",
+          "OtobusId": 21517
+        },
+        {
+          "KalanDurakSayisi": 188,
+          "HattinYonu": 1,
+          "KoorY": "28,21469667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,23152167",
+          "EngelliMi": false,
+          "HatNumarasi": 806,
+          "HatAdi": "KİRAZ - OTOGAR",
+          "OtobusId": 21518
+        }
+      ]
+    },
+    {
+      "keyword": "Bostanlı İskele",
+      "durak_kodu": 20028,
+      "durak_adi": "Bostanlı İskele",
+      "ilce": "KARŞIYAKA",
+      "approaching_count": 1,
+      "approaching": [
+        {
+          "KalanDurakSayisi": 29,
+          "HattinYonu": 1,
+          "KoorY": "27,03371",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,53561",
+          "EngelliMi": true,
+          "HatNumarasi": 595,
+          "HatAdi": "9 EYLÜL MAHALLESI - BOSTANLI İ",
+          "OtobusId": 12336
+        }
+      ]
+    },
+    {
+      "keyword": "Egekent",
+      "durak_kodu": 10800,
+      "durak_adi": "Egekent 4 Kavşak",
+      "ilce": "TORBALI",
+      "approaching_count": 5,
+      "approaching": [
+        {
+          "KalanDurakSayisi": 34,
+          "HattinYonu": 2,
+          "KoorY": "27,17647",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,30636667",
+          "EngelliMi": true,
+          "HatNumarasi": 705,
+          "HatAdi": "SARNIÇ AKTARMA-AYRANCILAR",
+          "OtobusId": 11206
+        },
+        {
+          "KalanDurakSayisi": 43,
+          "HattinYonu": 2,
+          "KoorY": "27,14484833",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,31334667",
+          "EngelliMi": false,
+          "HatNumarasi": 705,
+          "HatAdi": "SARNIÇ AKTARMA-AYRANCILAR",
+          "OtobusId": 2119
+        },
+        {
+          "KalanDurakSayisi": 154,
+          "HattinYonu": 1,
+          "KoorY": "28,21469667",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,23152167",
+          "EngelliMi": false,
+          "HatNumarasi": 806,
+          "HatAdi": "KİRAZ - OTOGAR",
+          "OtobusId": 21518
+        },
+        {
+          "KalanDurakSayisi": 154,
+          "HattinYonu": 1,
+          "KoorY": "28,215995",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,23184167",
+          "EngelliMi": false,
+          "HatNumarasi": 806,
+          "HatAdi": "KİRAZ - OTOGAR",
+          "OtobusId": 21017
+        },
+        {
+          "KalanDurakSayisi": 154,
+          "HattinYonu": 1,
+          "KoorY": "28,21495333",
+          "BisikletAparatliMi": false,
+          "KoorX": "38,23159667",
+          "EngelliMi": false,
+          "HatNumarasi": 806,
+          "HatAdi": "KİRAZ - OTOGAR",
+          "OtobusId": 21517
+        }
+      ]
+    }
+  ]
+}
